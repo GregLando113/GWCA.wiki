@@ -2,6 +2,9 @@ Welcome to the GWCA wiki!
 
 # Data Structure
 ## Game
+[[Known Source Files]]
+
+
 [[Client Context]] is main game structure used in game, houses large amount of game data. Game primarily accesses through thread-local storage. Function to access from within game thread is
 ```c
 GW::GameContext* GetClientContext()
@@ -19,3 +22,6 @@ Base structure for all entitys that exist in the game. Child classes include [[C
 [[Pathing]]
 ## Item
 [[ModStruct]]
+
+## Chat
+[[Known Chat Formatting Tags]]
