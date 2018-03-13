@@ -23,5 +23,7 @@ Base structure for all entitys that exist in the game. Child classes include [[C
 ## Item
 [[ModStruct]]
 
-## Chat
-[[Known Chat Formatting Tags]]
+## String
+[[String Format Tags]]
+
+[[String Encoding]]
