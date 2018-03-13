@@ -6,5 +6,6 @@
     - `@Quest` - Colors to quest text
     - `@Warning` - Yellow warning text.
     - `@Label` - Unsure
+    - `@SkillDull` - Dull grey text in skill descriptions
 * **`<quote=%d>`** - Following text will not be parsed, will show in bubble above agent.
 * **`<body>...</body>`** - Used in dialogs to specify a body paragraph
