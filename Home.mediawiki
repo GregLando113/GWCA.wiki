@@ -2,10 +2,10 @@ Welcome to the GWCA wiki!
 
 == Data Structure ==
 === Game ===
-[Client Context]
+[[Client Context]]
 === Agent ===
-[AgentIDs]
-[TypeIDs]
-[Pathing]
+[[AgentIDs]]
+[[TypeIDs]]
+[[Pathing]]
 === Item ===
-[ModStruct]
+[[ModStruct]]
