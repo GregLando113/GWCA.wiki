@@ -2,7 +2,7 @@
 
 # Structure
 The following sketch shows the 3 ways i could find of how the game processes the mod structure (bits):
-`
+```
 |32|31|30|29|28|27|26|25|24|23|22|21|20| 19 | 18 |17|16|15|14|13|12|11|10| 9| 8| 7| 6| 5| 4| 3| 2|   1  |
 |-----|-----------------------------|--|----|----|--------------------------|--------------------|------|
 | last|         identifier          |nl|show|           arg1                |           arg2            |
@@ -11,7 +11,7 @@ The following sketch shows the 3 ways i could find of how the game processes the
 |-----|-----------------------------|--|----|----|--------------------------|--------------------|------|
 | last|         identifier          |nl|show|arg4|                     arg5                      | arg6 |
 |-----|-----------------------------|--|----|----|--------------------------|--------------------|------|
-`
+```
 last: set for the last element of the mod list (only client internal, being the entry 0xC0000000 i found people labeling "garbage" in this thread :P)
 nl: whether the mod is displayed on a new line
 show: whether the mod is shown
@@ -20,7 +20,8 @@ identifier: the following is a list of all identifiers- and parameter-relations 
 
 # Known Identifiers
 
-`6: Requires Level {1}
+```
+6: Requires Level {1}
 7: [String {3}] // prefix
 513: Armor -{2} (while attacking)
 514: Armor -{2} (while casting)
@@ -137,10 +138,12 @@ identifier: the following is a list of all identifiers- and parameter-relations 
 644: Item's atribute +{2} (Stacking)
 645: Reduces [ConditionType {2}] duration on you by 20% (Stacking)
 646: [DamageType {2}] you receive increased by 3*{1}/2*{1}/{1} (on chest/leg/other armor)
-649: Health +{3}`
+649: Health +{3}
+```
 
 # Known Strings
-`29: Icy
+```
+29: Icy
 130: Ebon
 131: Shocking
 132: Fiery
@@ -263,10 +266,12 @@ identifier: the following is a list of all identifiers- and parameter-relations 
 364: Ebon
 365: Fiery
 366: Shocking
-367: Zealous`
+367: Zealous
+```
 
 # Known game hints
-`1: Gives your Hero an additional skill point
+```
+1: Gives your Hero an additional skill point
 2: Ice cubes: {param}
 3: Double-click to increase the size of a bag from 5 to 10 slots.
 4: Double-click to identify another item in your inventory.
@@ -291,12 +296,14 @@ identifier: the following is a list of all identifiers- and parameter-relations 
 30: Heaven's Arch (CokePLAY)
 31: Ithas Bow (Electronics Boutique)
 33: PvP Unlock Coupon
-34: Your account is not currently authorized to play Guild Wars. If you wish to continue playing, please click the 'Enter Store' button above and purchase the appropriate Guild Wars campaign.`
+34: Your account is not currently authorized to play Guild Wars. If you wish to continue playing, please click the 'Enter Store' button above and purchase the appropriate Guild Wars campaign.
+```
 
 # Known Consumable Hints
 ### credits to JC123 for compiling a large part of the list
 
-`0: Double-click to gain 1000 Balthazar faction.
+```
+0: Double-click to gain 1000 Balthazar faction.
 1: Double-click to drink. Excessive alcohol consumption will result in intoxication.
 2: Double-click for an armor bonus. This item cannot be used in PvP.
 3: Double-click for a Health bonus. This item cannot be used in PvP.
@@ -640,4 +647,4 @@ identifier: the following is a list of all identifiers- and parameter-relations 
 341: Countains a random miniature from the Seventh Birthday series. (Double-click to open.)
 342: Double-click to transform yourself into a Charr Legionnaire. This item has unlimited uses and can only be used in a town or outpost.
 343: Double-click to summon an ally from the mists that lasts for 30 minutes or until slain in combat. Summoning stones can only be activated once every 10 minutes per character, and only one summoned ally from a summoning stone can be present in an instance at a time. This item can only be used in explorable areas. This item costs 1 Skill Point to activate.
-344: "You've made an error by facing me. I shall excise you with the swiftest cuts." - Xunlai Archivist Argentum`
+344: "You've made an error by facing me. I shall excise you with the swiftest cuts." - Xunlai Archivist Argentum```
