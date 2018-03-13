@@ -1,7 +1,7 @@
 Welcome to the GWCA wiki!
 
-== Data Structure ==
-=== Game ===
+# Data Structure
+## Game
 [[Client Context]] is main game structure used in game, houses large amount of game data. Game primarily accesses through thread-local storage. Function to access from within game thread is
 ```c
 GW::GameContext* GetClientContext()
@@ -11,9 +11,9 @@ GW::GameContext* GetClientContext()
 }
 ```
 Outside of gamethread, is accessed through the "BasePointer" as known in earlier API's, is more accurately a thread context.
-=== Agent ===
+## Agent
 Base structure for all entitys that exist in the game. Child classes include [Character], [Item], and [Gadget (a.k.a. Signpost][Gadget].
 [Identification]
 [Pathing]
-=== Item ===
+## Item
 [ModStruct]
