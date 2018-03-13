@@ -12,8 +12,10 @@ GW::GameContext* GetClientContext()
 ```
 Outside of gamethread, is accessed through the "BasePointer" as known in earlier API's, is more accurately a thread context.
 ## Agent
-Base structure for all entitys that exist in the game. Child classes include [[Character]], [[Item]], and (Gadget (a.k.a. Signpost)[[Gadget]].
+Base structure for all entitys that exist in the game. Child classes include [[Character]], [[Item]], and [[Gadget]].
+
 [[Identification]]
+
 [[Pathing]]
 ## Item
 [[ModStruct]]
